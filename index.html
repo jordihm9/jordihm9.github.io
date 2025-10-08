@@ -27,35 +27,58 @@
     <!-- HEADER -->
     <header>
         <nav>
-            <div class="brand">
+            <div style="display: none;">
                 <a href="#landing">JHM</a>
             </div>
-            <ul class="nav-links">
-                <li class="nav-link">
+            <ul>
+                <li>
                     <a href="#about">About</a>
                 </li>
-                <li class="nav-link">
+                <li>
                     <a href="#skills">Skills</a>
                 </li>
-                <li class="nav-link">
+                <li>
                     <a href="#experience">Experience</a>
                 </li>
-                <li class="nav-link">
+                <li>
                     <a href="#certifications">Certifications</a>
                 </li>
             </ul>
-            <div class="burger">
+            <div style="display: none;" class="burger">
                 <div id="line1" class="line"></div>
                 <div id="line2" class="line"></div>
                 <div id="line3" class="line"></div>
             </div>
         </nav>
     </header>
-    <!-- MAIN -->
+
     <main>
+        <article id="welcome-message">
+            <p>Hi! <span class="wave">&#128075;</span></p>
+            <p>I am a frontend web developer, I love lightling-up beautiful and functional interfaces</p>
+        </article>
+        <article className="threed-section">
+            <p>Recently I have been working with 3D experiences. I've built modular configurators to bring customisation
+                to the next level</p>
+            <div class="threed-playground">
+                <div class="threed-perspective">
+                    <div id="box">
+                        <figure class="face front"></figure>
+                        <figure class="face left"></figure>
+                        <figure class="face right"></figure>
+                        <figure class="face bottom"></figure>
+                        <figure class="face top"></figure>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <!-- MAIN -->
+    <div style="display: none;">
 
         <!-- LANDING -->
-        <section id="landing">
+        </footer>
             <div class="text">
                 <h1>Jordi Hernàndez</h1>
                 <h2>Web developer & Web designer.</h2>
@@ -233,10 +256,10 @@
                 <img src="images/icons/deal.svg" alt="deal" class="icon">
             </div>
         </section>
-    </main>
+    </div>
 
     <!-- FOOTER -->
-    <footer>
+    <div style="display: none;">
         <div class="content">
             <div id="attributions">
                 <ul>
@@ -256,7 +279,7 @@
                 </ul>
             </div>
         </div>
-    </footer>
+    </div>
 
 </body>
 
